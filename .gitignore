@@ -1,0 +1,22 @@
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.vscode-insiders/
+.idea/
+
+# Arduino / PlatformIO
+.build/
+.pio/
+.pioenvs/
+.piolibdeps/
+*.elf
+*.map
+
+# Logs & temp
+*.log
+*.tmp
+*.bak
+
+# Generated docs
+docs/_build/
